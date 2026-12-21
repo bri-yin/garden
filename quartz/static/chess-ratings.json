@@ -1,7 +1,7 @@
 {
   "username": "briyin",
   "profileUrl": "https://www.chess.com/member/briyin",
-  "fetchedAt": "2026-12-20T15:14:14.079Z",
+  "fetchedAt": "2026-12-21T18:55:02.564Z",
   "history": [
     {
       "date": "2026-09-26",
@@ -1674,6 +1674,26 @@
         "blitz": {
           "rating": 786,
           "date": 1797649203,
+          "best": 1029
+        },
+        "bullet": {
+          "rating": 951,
+          "date": 1797532018,
+          "best": 1051
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "ratings": {
+        "rapid": {
+          "rating": 1439,
+          "date": 1797743462,
+          "best": 1486
+        },
+        "blitz": {
+          "rating": 796,
+          "date": 1797820577,
           "best": 1029
         },
         "bullet": {
